@@ -1,0 +1,83 @@
+# ==============================
+# Go Build Artifacts
+# ==============================
+/bin/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.app
+
+# Go coverage files
+coverage.out
+coverage.html
+*.coverprofile
+
+# ==============================
+# Environment Variables & Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# ==============================
+# Dependencies
+# ==============================
+vendor/
+
+# ==============================
+# IDE & Editor
+# ==============================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ==============================
+# Logs
+# ==============================
+*.log
+logs/
+
+# ==============================
+# Temporary Files
+# ==============================
+tmp/
+temp/
+*.tmp
+*.bak
+
+# ==============================
+# Test & Profiling
+# ==============================
+*.prof
+*.pprof
+*.mem
+*.trace
+
+# ==============================
+# Database & Local Development
+# ==============================
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+
+# ==============================
+# OS Files
+# ==============================
+Thumbs.db
+Desktop.ini
+
+# ==============================
+# Project Specific
+# ==============================
+/build/
+/release/
